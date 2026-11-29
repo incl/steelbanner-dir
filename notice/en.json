@@ -1,6 +1,13 @@
 {
- "ver": "4851efd00e434444976fbdd9ca8fa697",
+ "ver": "74dfb08f4141269d0d6c3dd7257b928e",
  "notices": [
+  {
+   "id": 39,
+   "title": "Boss Raid Open — Moon Elf · New Nature Cards",
+   "body": "@tag content\nMy Lord, the Boss Raid is open. Enter from “Modes” next to Sortie in the lobby, until Dec 14 (Mon) 05:00.\n\n## This Boss\n[card n_moonelf] A Nature legend not yet available from summons. Joins summons on Dec 14.\n- Escorts: Nature · Weakness: Machine (double damage)\n\n## Boss Raid\n- The boss's remaining HP carries over between fights. Bring it down over several fights.\n- Defeat it for kill gold and escort card shards, then a stronger boss appears in the next round. Every 3rd round also grants Gems.\n- Five fights a day, auto or by hand.\n- When the period ends, Endless Tower Season 2 opens.\n\n## New Nature Cards\n[cards el_queen f_toadstool n_harbinger]\n- Available from summons starting today. They also appear as boss escorts.",
+   "at": 1795937992,
+   "ends": 1797260399
+  },
   {
    "id": 38,
    "title": "New Cards — Howling Wolf & Wolf Alpha",
