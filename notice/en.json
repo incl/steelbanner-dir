@@ -1,6 +1,13 @@
 {
- "ver": "74dfb08f4141269d0d6c3dd7257b928e",
+ "ver": "30b6336b4cf51e9c3575282a60686d17",
  "notices": [
+  {
+   "id": 40,
+   "title": "New Mode — Banner Festival",
+   "body": "@tag content\nMy Lord, a new mode, the Banner Festival, is now open. Enter it from \"Modes\" next to the Sortie button in the lobby.\nIt's a tournament where you build a deck on the spot from cards you recruit — your own collection doesn't matter.\n\n## Qualifier — Deck-Building Survival\n- 8 players start together, and the last one standing wins.\n- Each turn goes Recruit → Deploy → Battle. Gold starts at 1 and rises by 1 each turn (max 10).\n- Buy cards from the shop to fill your deck (up to 12), and merge copies of the same card to raise its stars.\n- Your commander has 10 HP. Lose a battle and you take damage equal to the opponent's remaining cards; at 0 you're out.\n- You earn gold by placement — 1,500 gold for first place.\n- Entry fee: your first run each day is free, then it doubles each run (up to 3,200 gold). It resets to free at 05:00 every day.\n\n## Finished Decks & the Main Event\n- Finish a qualifier in the top 3 and your final battlefield is saved as a \"finished deck.\"\n- Pick one finished deck as your Finals deck in Festival Home and enter the Main Event once a day.\n- Your opponents are other Lords' decks. Open the Quarterfinal → Semifinal → Final one by one and earn gold and gems each round. A champion earns 1,050 gold and 50 gems.\n- Each finished deck can enter the Main Event up to three times, then it retires into your records.\n\nA tutorial will guide you on your first visit, and you can review the rules anytime from Help on the Festival screen. May your banner fly highest!",
+   "at": 1796190205,
+   "ends": 1797433199
+  },
   {
    "id": 39,
    "title": "Boss Raid Open — Moon Elf · New Nature Cards",
@@ -28,20 +35,6 @@
    "body": "@tag patch\nMy liege, here is what's new in the latest version.\nUpdate the app from the store to receive the changes below.\n\n## Demon Card Adjustments\n[nerf d_darkknight] Now gains +1/+1 only when another Demon ally takes damage, instead of any ally.\n[buff d_vampire] Instead of +1/+1 if any ally is damaged, now gains +1/+1 for each damaged ally.\n[change u_vampirelord] Stolen health now counts as damage. Max health stays the same, and effects that trigger when an ally takes damage, such as Blood Countess and Demon Empress, now activate.\n\n## Machine Card Adjustments\n[buff w_cannoneer] Slay effect now gives a card of the same faction in your deck +2/+2 instead of +1/+1.\n- This follows the attack and health changes announced in the previous notice.\n\n## Card Descriptions\n- Skill descriptions that said \"same faction\" now show the actual faction name. (e.g. \"a Machine card in your deck\")\n\n## Visual Improvements\n- When Blood Countess triggers, a crimson glow and blood drops rise above the card.\n- When Vampire Lord steals health, blood drops stream into it.\n- Apprentice Witch's Opening throws a potion flask that shatters, and Battle Mage's Opening sends a magic ring to each target.\n- When granting Frontline, a shield flies from the giving card to the receiving card.\n- Cards with the Defense skill now show \"Defense!\" as the attack approaches, so you can see which effect triggers.\n- When both cards strike back at each other, their damage is shown at the same time.\n- In auto battle, it's easier to see which of the three cards was picked.\n- Tapping the screen now gives a small sparkle.\n\n## Convenience\n- A sort button has been added to owned cards in the Deck tab. Each tap cycles through rarity high/low and level high/low.\n- Japanese is now supported, and card voices follow your screen language.\n- Large amounts are now shortened (e.g. 123.4M).\n- Your gold is now shown at the top right of the Training screen.\n\n## League\n- Rankings now show Power instead of score and wins.\n- Other lords' info windows no longer show last login, battle record, or join date.\n\nWe'll keep refining the battlefield for you. Thank you!",
    "at": 1795406752,
    "ends": 1796655599
-  },
-  {
-   "id": 35,
-   "title": "New Cards — Iron Titan & Clockwork Doll",
-   "body": "@tag new\nMy liege, two new cards have joined the Machine faction.\n\n[card w_titan] It has a shield that takes two hits to break.\n\n[card n_automaton] When it falls, it powers up another Machine card in your deck.\n\n## How to Get Them\n- Now appearing in summons starting today.",
-   "at": 1794788546,
-   "ends": 1796050799
-  },
-  {
-   "id": 34,
-   "title": "Machine Card Balance Adjustments",
-   "body": "@tag patch\nMy liege, we have adjusted the stats of two Machine cards.\n\n## Changes\n[change w_cannoneer atk 3>4 hp 3>2] Higher attack makes it easier to finish off enemies.\n[change w_engineer atk 1>3 hp 4>1] Falls sooner, so it powers up Machine cards in your deck more often.\n\n- The changes apply right away, no app update needed.",
-   "at": 1794788102,
-   "ends": 1796050799
   },
   {
    "id": 32,
