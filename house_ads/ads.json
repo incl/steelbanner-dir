@@ -1,0 +1,529 @@
+{
+ "secs": 8,
+ "words": {
+  "ko": {
+   "ad": "광고",
+   "wait": "%d초 뒤 보상",
+   "take": "보상 받기",
+   "store": "Google Play에서 보기"
+  },
+  "en": {
+   "ad": "Ad",
+   "wait": "Reward in %ds",
+   "take": "Get reward",
+   "store": "View on Google Play"
+  },
+  "ja": {
+   "ad": "広告",
+   "wait": "報酬まで%d秒",
+   "take": "報酬を受け取る",
+   "store": "Google Playで見る"
+  },
+  "zh_TW": {
+   "ad": "廣告",
+   "wait": "%d 秒後領獎",
+   "take": "領取獎勵",
+   "store": "前往 Google Play"
+  },
+  "zh_CN": {
+   "ad": "广告",
+   "wait": "%d 秒后领奖",
+   "take": "领取奖励",
+   "store": "前往 Google Play"
+  },
+  "vi": {
+   "ad": "Quảng cáo",
+   "wait": "Thưởng sau %ds",
+   "take": "Nhận thưởng",
+   "store": "Xem trên Google Play"
+  },
+  "th": {
+   "ad": "โฆษณา",
+   "wait": "รับรางวัลใน %d วิ",
+   "take": "รับรางวัล",
+   "store": "ดูใน Google Play"
+  },
+  "id": {
+   "ad": "Iklan",
+   "wait": "Hadiah dalam %ds",
+   "take": "Ambil hadiah",
+   "store": "Lihat di Google Play"
+  },
+  "ms": {
+   "ad": "Iklan",
+   "wait": "Ganjaran dalam %ds",
+   "take": "Ambil ganjaran",
+   "store": "Lihat di Google Play"
+  },
+  "es": {
+   "ad": "Anuncio",
+   "wait": "Premio en %d s",
+   "take": "Recoger premio",
+   "store": "Ver en Google Play"
+  },
+  "pt_BR": {
+   "ad": "Anúncio",
+   "wait": "Prêmio em %d s",
+   "take": "Pegar prêmio",
+   "store": "Ver no Google Play"
+  },
+  "fr": {
+   "ad": "Publicité",
+   "wait": "Bonus dans %d s",
+   "take": "Récupérer",
+   "store": "Voir sur Google Play"
+  },
+  "de": {
+   "ad": "Werbung",
+   "wait": "Belohnung in %d s",
+   "take": "Abholen",
+   "store": "Bei Google Play ansehen"
+  },
+  "ru": {
+   "ad": "Реклама",
+   "wait": "Награда через %d с",
+   "take": "Забрать",
+   "store": "Открыть в Google Play"
+  },
+  "it": {
+   "ad": "Annuncio",
+   "wait": "Premio tra %d s",
+   "take": "Ritira premio",
+   "store": "Vedi su Google Play"
+  },
+  "pl": {
+   "ad": "Reklama",
+   "wait": "Nagroda za %d s",
+   "take": "Odbierz",
+   "store": "Zobacz w Google Play"
+  },
+  "tr": {
+   "ad": "Reklam",
+   "wait": "%d sn sonra ödül",
+   "take": "Ödülü al",
+   "store": "Google Play'de gör"
+  }
+ },
+ "ads": [
+  {
+   "id": "jojo",
+   "package": "com.teranore.chuljeongjojo",
+   "name": {
+    "ko": "조조 출정기",
+    "en": "Cao Cao: The March",
+    "ja": "曹操出征記",
+    "zh_TW": "曹操出征記",
+    "zh_CN": "曹操出征记",
+    "vi": "Tào Tháo Xuất Chinh Ký",
+    "th": "โจโฉ ออกศึก",
+    "id": "Cao Cao: Ekspedisi",
+    "ms": "Cao Cao: Ekspedisi",
+    "es": "Cao Cao: La Marcha",
+    "pt_BR": "Cao Cao: A Marcha",
+    "fr": "Cao Cao : La Marche",
+    "de": "Feldzug des Cao Cao",
+    "ru": "Цао Цао: Поход",
+    "it": "Cao Cao: La Marcia",
+    "pl": "Cao Cao: Wymarsz",
+    "tr": "Cao Cao: Sefer"
+   },
+   "text": {
+    "ko": "난세의 간웅 조조가 되어 싸우는 한 화면 전술 전투",
+    "en": "March with Cao Cao! One-screen tactics, duels & stratagems. No forced ads.",
+    "ja": "乱世の奸雄・曹操の出征！一画面の戦術戦・一騎討ち・策略を楽しもう。無課金で最後まで、強制広告なし",
+    "zh_TW": "亂世奸雄曹操出征！單畫面戰術對決、單挑、策略——不課金也能玩到底，無強制廣告",
+    "zh_CN": "乱世奸雄曹操出征！一屏战术对决、单挑与计策——不付费也能通关，无强制广告",
+    "vi": "Theo Tào Tháo xuất chinh: chiến thuật, đơn đấu. Chơi miễn phí, không ép xem QC.",
+    "th": "นำโจโฉออกศึก วางกลศึก ดวลเดี่ยว เล่นฟรีจนจบ ไม่บังคับดูโฆษณา",
+    "id": "Taktik dan Duel bersama Cao Cao! Gratis hingga tamat, tanpa iklan wajib.",
+    "ms": "Taktik Cao Cao, Duel dan Muslihat. Tamat tanpa berbelanja, tiada iklan paksa!",
+    "es": "Cao Cao: táctica y duelos. Hasta el final gratis, sin anuncios forzados.",
+    "pt_BR": "Comande Cao Cao: tática e duelos. Jogue até o fim grátis, sem anúncios forçados.",
+    "fr": "Cao Cao : tactique, duels et stratagèmes. Jusqu’au bout, sans pub forcée.",
+    "de": "Cao Caos Feldzug: Taktik und Duelle. Gratis bis zum Ende. Keine Zwangswerbung.",
+    "ru": "Поход Цао Цао: тактика и поединки. До конца бесплатно, без навязанной рекламы.",
+    "it": "Cao Cao: tattica, duelli e stratagemmi. Gratis, senza pubblicità obbligatoria.",
+    "pl": "Cao Cao: taktyka, pojedynki, fortele. Do końca bez opłat i wymuszonych reklam",
+    "tr": "Cao Cao ile taktik ve düello! Sonuna dek ücretsiz, zorunlu reklam yok."
+   },
+   "feature": {
+    "ko": "jojo_652c8f471f.jpg",
+    "en": "jojo_8eb1ecc342.jpg",
+    "ja": "jojo_4cfe7baca5.jpg",
+    "zh_TW": "jojo_8ff6286679.jpg",
+    "zh_CN": "jojo_18ce1c9175.jpg",
+    "vi": "jojo_0e8553f4ec.jpg",
+    "th": "jojo_01145f45da.jpg",
+    "id": "jojo_aefa1074b9.jpg",
+    "ms": "jojo_c382ac88ed.jpg",
+    "es": "jojo_5b9552f6df.jpg",
+    "pt_BR": "jojo_55ded80ece.jpg",
+    "fr": "jojo_1e904e0765.jpg",
+    "de": "jojo_51bc80714d.jpg",
+    "ru": "jojo_2e7140c316.jpg",
+    "it": "jojo_7ede7ccbf5.jpg",
+    "pl": "jojo_56a155aac9.jpg",
+    "tr": "jojo_ab1d75e575.jpg"
+   },
+   "shots": {
+    "ko": [
+     "jojo_310d57739a.jpg",
+     "jojo_a361e70a49.jpg",
+     "jojo_a187614d2c.jpg"
+    ],
+    "en": [
+     "jojo_5da43e972c.jpg",
+     "jojo_9a38d119d6.jpg",
+     "jojo_45e3c84ef6.jpg"
+    ],
+    "ja": [
+     "jojo_499472bf37.jpg",
+     "jojo_07d60b4331.jpg",
+     "jojo_98e0dc6dd0.jpg"
+    ],
+    "zh_TW": [
+     "jojo_318f089733.jpg",
+     "jojo_ab0b252c1b.jpg",
+     "jojo_e5b1172fdc.jpg"
+    ],
+    "zh_CN": [
+     "jojo_a001d96f3f.jpg",
+     "jojo_2e88f158db.jpg",
+     "jojo_b026fc909d.jpg"
+    ],
+    "vi": [
+     "jojo_92ccd665a9.jpg",
+     "jojo_8ae30262a7.jpg",
+     "jojo_d2662e22c9.jpg"
+    ],
+    "th": [
+     "jojo_0b9006c56e.jpg",
+     "jojo_837bc21793.jpg",
+     "jojo_eb2f71bd3f.jpg"
+    ],
+    "id": [
+     "jojo_e7648bdc2c.jpg",
+     "jojo_99a54aa667.jpg",
+     "jojo_bbe4924fca.jpg"
+    ],
+    "ms": [
+     "jojo_17faa4e746.jpg",
+     "jojo_7151b81bcc.jpg",
+     "jojo_844cfeeccd.jpg"
+    ],
+    "es": [
+     "jojo_0afd533cfe.jpg",
+     "jojo_0fe70b6d3c.jpg",
+     "jojo_64138e5f65.jpg"
+    ],
+    "pt_BR": [
+     "jojo_15b0652332.jpg",
+     "jojo_471301edd6.jpg",
+     "jojo_2ebac7b5ce.jpg"
+    ],
+    "fr": [
+     "jojo_b7916f0fef.jpg",
+     "jojo_17bc77c5ff.jpg",
+     "jojo_574e35e5db.jpg"
+    ],
+    "de": [
+     "jojo_c177ff2c06.jpg",
+     "jojo_945ec832b9.jpg",
+     "jojo_8f2944d9de.jpg"
+    ],
+    "ru": [
+     "jojo_0ffe2f7ffe.jpg",
+     "jojo_53b25d28f6.jpg",
+     "jojo_e02b4c5364.jpg"
+    ],
+    "it": [
+     "jojo_c86dfa9b5d.jpg",
+     "jojo_104444b3c7.jpg",
+     "jojo_c07f9bd64c.jpg"
+    ],
+    "pl": [
+     "jojo_a81aa250f2.jpg",
+     "jojo_d8aa9ec9d6.jpg",
+     "jojo_fefdc5fcf9.jpg"
+    ],
+    "tr": [
+     "jojo_53df9371d0.jpg",
+     "jojo_24458bb4da.jpg",
+     "jojo_2054d86991.jpg"
+    ]
+   }
+  },
+  {
+   "id": "chuljeong",
+   "package": "com.teranore.chuljeong",
+   "name": {
+    "ko": "삼국 출정기",
+    "en": "Three Kingdoms: The March",
+    "ja": "三国出征記",
+    "zh_TW": "三國出征記",
+    "zh_CN": "三国出征记",
+    "vi": "Tam Quốc Xuất Chinh Ký",
+    "th": "สามก๊ก ออกศึก",
+    "id": "Tiga Negara: Ekspedisi",
+    "ms": "Tiga Negara: Ekspedisi",
+    "es": "Tres Reinos: La Marcha",
+    "pt_BR": "Três Reinos: A Marcha",
+    "fr": "Trois Royaumes : La Marche",
+    "de": "Feldzug der Drei Reiche",
+    "ru": "Три царства: Поход",
+    "it": "Tre Regni: La Marcia",
+    "pl": "Trzy Królestwa: Wymarsz",
+    "tr": "Üç Krallık: Sefer"
+   },
+   "text": {
+    "ko": "유비와 삼형제의 원정을 그린 한 화면 전술 전투",
+    "en": "Ride with Liu Bei's sworn brothers! Tactics, duels & stratagems. No forced ads.",
+    "ja": "劉備と義兄弟の遠征！一画面の戦術バトル・一騎討ち・策略。無料で最後まで、強制広告なし",
+    "zh_TW": "與劉備和結義兄弟一同遠征！一畫面戰棋、單挑、計略。免費玩到最後，沒有強制廣告",
+    "zh_CN": "与刘备和结义兄弟一同远征！一屏战棋、单挑、计略。免费玩到最后，没有强制广告",
+    "vi": "Cùng Lưu Bị xuất chinh! Chiến thuật, đấu tướng, mưu kế. Không ép xem quảng cáo",
+    "th": "ออกศึกกับเล่าปี่! วางแผนรบ ดวลเดี่ยว กลยุทธ์ เล่นฟรี ไม่บังคับดูโฆษณา",
+    "id": "Berangkat perang bersama Liu Bei! Taktik, duel, dan siasat. Tanpa iklan paksa.",
+    "ms": "Turun berperang bersama Liu Bei! Taktik, duel dan muslihat. Tiada iklan paksa.",
+    "es": "¡Marcha con Liu Bei! Tácticas, duelos y estratagemas. Sin anuncios forzados.",
+    "pt_BR": "Marche com Liu Bei! Táticas, duelos e estratagemas. Sem anúncios forçados.",
+    "fr": "Partez avec Liu Bei et ses frères ! Tactique, duels et ruses. Aucune pub forcée.",
+    "de": "Zieh mit Liu Bei in den Krieg! Taktik, Duelle, Listen. Keine Zwangswerbung.",
+    "ru": "В поход с Лю Бэем! Тактика, поединки, хитрости. Без навязанной рекламы.",
+    "it": "Parti con Liu Bei! Tattica, duelli e stratagemmi. Niente pubblicità forzata.",
+    "pl": "Rusz z Liu Bei i braćmi! Taktyka, pojedynki, fortele. Bez wymuszonych reklam.",
+    "tr": "Liu Bei ve kardeşleriyle sefere çık! Taktik, düello, hile. Zorunlu reklam yok."
+   },
+   "feature": {
+    "ko": "chuljeong_82b45b38d3.jpg",
+    "en": "chuljeong_b611a7f8d5.jpg",
+    "ja": "chuljeong_bc5a533c24.jpg",
+    "zh_TW": "chuljeong_b3ddbd6d1b.jpg",
+    "zh_CN": "chuljeong_f1ea70ad92.jpg",
+    "vi": "chuljeong_e56b06deb0.jpg",
+    "th": "chuljeong_7661648d21.jpg",
+    "id": "chuljeong_5d854b4161.jpg",
+    "ms": "chuljeong_3efb61dddb.jpg",
+    "es": "chuljeong_27e906d484.jpg",
+    "pt_BR": "chuljeong_988d7df0f4.jpg",
+    "fr": "chuljeong_c94346b03f.jpg",
+    "de": "chuljeong_3d9d9c5d67.jpg",
+    "ru": "chuljeong_9dfd0a183e.jpg",
+    "it": "chuljeong_338228a094.jpg",
+    "pl": "chuljeong_1a516470f7.jpg",
+    "tr": "chuljeong_595e618d00.jpg"
+   },
+   "shots": {
+    "ko": [
+     "chuljeong_432d1e33ee.jpg",
+     "chuljeong_c6cd20388a.jpg",
+     "chuljeong_979f0c010c.jpg"
+    ],
+    "en": [
+     "chuljeong_d17f35f574.jpg",
+     "chuljeong_99e0d16d76.jpg",
+     "chuljeong_8612c385f9.jpg"
+    ],
+    "ja": [
+     "chuljeong_b8faae0edd.jpg",
+     "chuljeong_d6c87daf43.jpg",
+     "chuljeong_98d491f8c7.jpg"
+    ],
+    "zh_TW": [
+     "chuljeong_4fa1d66a1d.jpg",
+     "chuljeong_29013de8fa.jpg",
+     "chuljeong_26ad8f34c8.jpg"
+    ],
+    "zh_CN": [
+     "chuljeong_c47e2c74d8.jpg",
+     "chuljeong_4d7b48278d.jpg",
+     "chuljeong_b3a48330f7.jpg"
+    ],
+    "vi": [
+     "chuljeong_9bd3094355.jpg",
+     "chuljeong_44f16be2db.jpg",
+     "chuljeong_198a523214.jpg"
+    ],
+    "th": [
+     "chuljeong_e2fda29fa9.jpg",
+     "chuljeong_1d68f497b5.jpg",
+     "chuljeong_21d4a21ef1.jpg"
+    ],
+    "id": [
+     "chuljeong_8168df9a0f.jpg",
+     "chuljeong_1bc3724069.jpg",
+     "chuljeong_5500af7567.jpg"
+    ],
+    "ms": [
+     "chuljeong_ab792984ce.jpg",
+     "chuljeong_60fbbe937b.jpg",
+     "chuljeong_520138ea65.jpg"
+    ],
+    "es": [
+     "chuljeong_7eaa02a9d5.jpg",
+     "chuljeong_364b6a53d8.jpg",
+     "chuljeong_687f433a72.jpg"
+    ],
+    "pt_BR": [
+     "chuljeong_481eba383b.jpg",
+     "chuljeong_4e4888f252.jpg",
+     "chuljeong_94404d6ba2.jpg"
+    ],
+    "fr": [
+     "chuljeong_cc086e1c99.jpg",
+     "chuljeong_7cbc61f96d.jpg",
+     "chuljeong_8b2a0d769b.jpg"
+    ],
+    "de": [
+     "chuljeong_9ea3c07aec.jpg",
+     "chuljeong_af5752dc95.jpg",
+     "chuljeong_5588eab8d4.jpg"
+    ],
+    "ru": [
+     "chuljeong_ed2d4e5e11.jpg",
+     "chuljeong_90ff0d4ffd.jpg",
+     "chuljeong_fd12978cf3.jpg"
+    ],
+    "it": [
+     "chuljeong_78c8a2f8f2.jpg",
+     "chuljeong_7af75ecd7a.jpg",
+     "chuljeong_b96c4a1199.jpg"
+    ],
+    "pl": [
+     "chuljeong_327a310973.jpg",
+     "chuljeong_badabf2a48.jpg",
+     "chuljeong_ba236ef855.jpg"
+    ],
+    "tr": [
+     "chuljeong_7b6700e406.jpg",
+     "chuljeong_ea59cd9b5c.jpg",
+     "chuljeong_b129d19587.jpg"
+    ]
+   }
+  },
+  {
+   "id": "steelbanner",
+   "package": "com.teranore.steelbanner",
+   "name": {
+    "ko": "스틸배너: 카드듀얼",
+    "en": "Steelbanner"
+   },
+   "text": {
+    "ko": "카드마다 다른 기술로 뒤집는 카드 전투",
+    "en": "Card duels where every card's skill can turn the tide"
+   },
+   "feature": {
+    "ko": "steelbanner_a150229ee9.jpg",
+    "en": "steelbanner_36dc73235b.jpg"
+   },
+   "shots": {
+    "ko": [
+     "steelbanner_fe1c1a9fab.jpg",
+     "steelbanner_a1b190f6a4.jpg",
+     "steelbanner_1dbaff281f.jpg"
+    ],
+    "en": [
+     "steelbanner_0f49806685.jpg",
+     "steelbanner_239972a7fa.jpg",
+     "steelbanner_e200fb763d.jpg"
+    ]
+   }
+  },
+  {
+   "id": "hexwarren",
+   "package": "com.teranore.hexwarren",
+   "name": {
+    "ko": "HEXWARREN : 마녀의 던전",
+    "en": "HEXWARREN"
+   },
+   "text": {
+    "ko": "한 손으로 즐기는 턴제 던전 로그라이크",
+    "en": "A one-handed, turn-based dungeon roguelike"
+   },
+   "feature": {
+    "en": "hexwarren_51f4153669.jpg"
+   },
+   "shots": {
+    "ko": [
+     "hexwarren_155d217709.jpg",
+     "hexwarren_cc51980ca8.jpg",
+     "hexwarren_1e1c428f4b.jpg"
+    ],
+    "en": [
+     "hexwarren_2c3abe5308.jpg",
+     "hexwarren_4d361f2b6a.jpg",
+     "hexwarren_91a74f7484.jpg"
+    ]
+   }
+  },
+  {
+   "id": "blockflare",
+   "package": "com.teranore.blockflare",
+   "name": {
+    "ko": "블록플레어",
+    "en": "blockflare"
+   },
+   "text": {
+    "ko": "조각을 놓고 줄을 지우는 블록 퍼즐",
+    "en": "Place the pieces, clear the lines"
+   },
+   "feature": {
+    "en": "blockflare_1f3d6fa532.jpg"
+   },
+   "shots": {
+    "ko": [
+     "blockflare_3e6f12aa24.jpg"
+    ],
+    "en": [
+     "blockflare_72f4ff32b0.jpg"
+    ]
+   }
+  },
+  {
+   "id": "sudoku",
+   "package": "com.teranore.sudoku",
+   "name": {
+    "ko": "스도쿠플레어",
+    "en": "Sudoku Flare"
+   },
+   "text": {
+    "ko": "숫자를 하나씩, 차분하게",
+    "en": "One number at a time, at your own pace"
+   },
+   "feature": {
+    "en": "sudoku_230ac60f77.jpg"
+   },
+   "shots": {
+    "ko": [
+     "sudoku_6c9c554bfe.jpg"
+    ],
+    "en": [
+     "sudoku_eedf49ea71.jpg"
+    ]
+   }
+  },
+  {
+   "id": "reaper",
+   "package": "com.teranore.reaper",
+   "langs": [
+    "ko"
+   ],
+   "name": {
+    "ko": "사신의 장부"
+   },
+   "text": {
+    "ko": "서른 명을 거둘지 살릴지 판결하는 픽셀 스토리"
+   },
+   "feature": {
+    "ko": "reaper_82302c9192.jpg"
+   },
+   "shots": {
+    "ko": [
+     "reaper_faa1eadce3.jpg",
+     "reaper_fcb8bd64a2.jpg",
+     "reaper_a8e524b57d.jpg"
+    ]
+   }
+  }
+ ]
+}
