@@ -106,6 +106,450 @@
  },
  "ads": [
   {
+   "id": "jaryong",
+   "package": "com.teranore.chuljeongjaryong",
+   "name": {
+    "ko": "조자룡 출정기",
+    "en": "Zhao Yun: The March - Idle RPG",
+    "ja": "趙子龍出征記：放置RPG",
+    "zh_TW": "趙子龍出征記：放置RPG",
+    "zh_CN": "赵子龙出征记：挂机RPG",
+    "vi": "Triệu Vân Xuất Chinh: Idle RPG",
+    "th": "จูล่ง ออกศึก: RPG แนว Idle",
+    "id": "Zhao Yun: The March - RPG Idle",
+    "ms": "Zhao Yun: Ekspedisi - RPG AFK",
+    "es": "Zhao Yun: La Marcha - RPG idle",
+    "pt_BR": "Zhao Yun: A Marcha - RPG Idle",
+    "fr": "Zhao Yun: La Marche - RPG idle",
+    "de": "Zhao Yun: Der Feldzug - Idle",
+    "ru": "Чжао Юнь: Поход – Idle RPG",
+    "it": "Zhao Yun: La Marcia - Idle RPG",
+    "pl": "Zhao Yun: Wyprawa - Idle RPG",
+    "tr": "Zhao Yun: Sefer - Idle RPG"
+   },
+   "text": {
+    "ko": "창 한 자루로 천 리를 달리는 조운의 삼국지 방치형 RPG",
+    "en": "Zhao Yun rides on! A Three Kingdoms idle RPG that fights for you. No forced ads.",
+    "ja": "一槍で千里を駆ける趙雲！オートで戦い、休んでいる間も強くなる三国志放置RPG。強制広告なし",
+    "zh_TW": "一桿長槍馳騁千里的趙雲！自動戰鬥、休息時也會成長的三國志放置RPG。無強制廣告",
+    "zh_CN": "一杆长枪驰骋千里的赵云！自动战斗、休息时也会成长的三国志挂机RPG。无强制广告",
+    "vi": "Triệu Vân tung hoành! RPG treo máy Tam Quốc tự đánh thay bạn. Không ép xem QC.",
+    "th": "จูล่งบุกตะลุยพันลี้! RPG สามก๊กแนว Idle สู้เองอัตโนมัติ ไม่มีโฆษณาบังคับ",
+    "id": "Zhao Yun melaju! RPG idle Tiga Kerajaan, bertarung sendiri. Tanpa iklan paksa.",
+    "ms": "Zhao Yun mara! RPG AFK Tiga Kerajaan yang bertempur sendiri. Tiada iklan paksa.",
+    "es": "¡Zhao Yun cabalga! RPG idle de los Tres Reinos que lucha por ti. Sin anuncios",
+    "pt_BR": "Zhao Yun avança! RPG idle dos Três Reinos que luta por você. Sem ads forçados.",
+    "fr": "RPG idle des Trois Royaumes : Zhao Yun combat pour toi. Sans pub forcée.",
+    "de": "Zhao Yun reitet! Drei-Reiche-Idle-RPG, das für dich kämpft. Keine Zwangswerbung.",
+    "ru": "Idle-RPG о Троецарствии: Чжао Юнь сражается сам. Без навязанной рекламы.",
+    "it": "Zhao Yun cavalca! RPG idle dei Tre Regni che lotta per te. No pubblicità forzata",
+    "pl": "Idle RPG z Trzech Królestw: Zhao Yun walczy za ciebie. Bez reklam na siłę.",
+    "tr": "Zhao Yun yolda! Senin için savaşan Üç Krallık idle RPG'si. Zorunlu reklam yok."
+   },
+   "feature": {
+    "ko": "jaryong_2e9adff32c.jpg",
+    "en": "jaryong_e1a2753969.jpg",
+    "ja": "jaryong_ec0dd20be6.jpg",
+    "zh_TW": "jaryong_e48bee7ba5.jpg",
+    "zh_CN": "jaryong_a7962029eb.jpg",
+    "vi": "jaryong_23cc78b638.jpg",
+    "th": "jaryong_1730a8bea7.jpg",
+    "id": "jaryong_f73e363e8c.jpg",
+    "ms": "jaryong_d6b92ab581.jpg",
+    "es": "jaryong_2fdc1301f0.jpg",
+    "pt_BR": "jaryong_169b43b183.jpg",
+    "fr": "jaryong_d3da0468b0.jpg",
+    "de": "jaryong_8d84ee8cb2.jpg",
+    "ru": "jaryong_baf7b7c0aa.jpg",
+    "it": "jaryong_bf1a484039.jpg",
+    "pl": "jaryong_1a5f547356.jpg",
+    "tr": "jaryong_d2191b3b4f.jpg"
+   },
+   "shots": {
+    "ko": [
+     "jaryong_257578e828.jpg",
+     "jaryong_05e3fe6dce.jpg",
+     "jaryong_1b0ccc0053.jpg"
+    ],
+    "en": [
+     "jaryong_9816933ee8.jpg",
+     "jaryong_17bf42281d.jpg",
+     "jaryong_ed68c3fb30.jpg"
+    ],
+    "ja": [
+     "jaryong_b7e3369b59.jpg",
+     "jaryong_7e65eb5ecc.jpg",
+     "jaryong_aa479a8c0f.jpg"
+    ],
+    "zh_TW": [
+     "jaryong_f9786c03f8.jpg",
+     "jaryong_b5ad796c79.jpg",
+     "jaryong_26ee70b438.jpg"
+    ],
+    "zh_CN": [
+     "jaryong_a6a64d31ff.jpg",
+     "jaryong_6cfe89f533.jpg",
+     "jaryong_47dd0ee599.jpg"
+    ],
+    "vi": [
+     "jaryong_0ac37c62fa.jpg",
+     "jaryong_5c9554772b.jpg",
+     "jaryong_378dd32c8d.jpg"
+    ],
+    "th": [
+     "jaryong_0fff281bfa.jpg",
+     "jaryong_d64628038d.jpg",
+     "jaryong_c48ae19a00.jpg"
+    ],
+    "id": [
+     "jaryong_ca489e0c99.jpg",
+     "jaryong_70a4a46283.jpg",
+     "jaryong_2f33784f3a.jpg"
+    ],
+    "ms": [
+     "jaryong_9ca03d06d6.jpg",
+     "jaryong_6bd5cdb210.jpg",
+     "jaryong_c697f88a50.jpg"
+    ],
+    "es": [
+     "jaryong_6984113897.jpg",
+     "jaryong_493845ca63.jpg",
+     "jaryong_b115925a4a.jpg"
+    ],
+    "pt_BR": [
+     "jaryong_38aa057c67.jpg",
+     "jaryong_4dbc004a45.jpg",
+     "jaryong_d388708aac.jpg"
+    ],
+    "fr": [
+     "jaryong_59e64f0e49.jpg",
+     "jaryong_a24e5992b3.jpg",
+     "jaryong_da8373f466.jpg"
+    ],
+    "de": [
+     "jaryong_a22e0e8191.jpg",
+     "jaryong_6ad3144a06.jpg",
+     "jaryong_4110834114.jpg"
+    ],
+    "ru": [
+     "jaryong_f7529b9725.jpg",
+     "jaryong_5678fb2fd0.jpg",
+     "jaryong_df0e9ebc64.jpg"
+    ],
+    "it": [
+     "jaryong_2f8f809fc0.jpg",
+     "jaryong_dec47e3a95.jpg",
+     "jaryong_e837a87fb4.jpg"
+    ],
+    "pl": [
+     "jaryong_dcc9f5bf2a.jpg",
+     "jaryong_b9ac5aaf8b.jpg",
+     "jaryong_3998c46e51.jpg"
+    ],
+    "tr": [
+     "jaryong_95f3e91cfb.jpg",
+     "jaryong_4cdef2564a.jpg",
+     "jaryong_200d20836b.jpg"
+    ]
+   }
+  },
+  {
+   "id": "jaryong2",
+   "package": "com.teranore.chuljeongjaryong",
+   "name": {
+    "ko": "조자룡 출정기",
+    "en": "Zhao Yun: The March - Idle RPG",
+    "ja": "趙子龍出征記：放置RPG",
+    "zh_TW": "趙子龍出征記：放置RPG",
+    "zh_CN": "赵子龙出征记：挂机RPG",
+    "vi": "Triệu Vân Xuất Chinh: Idle RPG",
+    "th": "จูล่ง ออกศึก: RPG แนว Idle",
+    "id": "Zhao Yun: The March - RPG Idle",
+    "ms": "Zhao Yun: Ekspedisi - RPG AFK",
+    "es": "Zhao Yun: La Marcha - RPG idle",
+    "pt_BR": "Zhao Yun: A Marcha - RPG Idle",
+    "fr": "Zhao Yun: La Marche - RPG idle",
+    "de": "Zhao Yun: Der Feldzug - Idle",
+    "ru": "Чжао Юнь: Поход – Idle RPG",
+    "it": "Zhao Yun: La Marcia - Idle RPG",
+    "pl": "Zhao Yun: Wyprawa - Idle RPG",
+    "tr": "Zhao Yun: Sefer - Idle RPG"
+   },
+   "text": {
+    "ko": "창 한 자루로 천 리를 달리는 조운의 삼국지 방치형 RPG",
+    "en": "Zhao Yun rides on! A Three Kingdoms idle RPG that fights for you. No forced ads.",
+    "ja": "一槍で千里を駆ける趙雲！オートで戦い、休んでいる間も強くなる三国志放置RPG。強制広告なし",
+    "zh_TW": "一桿長槍馳騁千里的趙雲！自動戰鬥、休息時也會成長的三國志放置RPG。無強制廣告",
+    "zh_CN": "一杆长枪驰骋千里的赵云！自动战斗、休息时也会成长的三国志挂机RPG。无强制广告",
+    "vi": "Triệu Vân tung hoành! RPG treo máy Tam Quốc tự đánh thay bạn. Không ép xem QC.",
+    "th": "จูล่งบุกตะลุยพันลี้! RPG สามก๊กแนว Idle สู้เองอัตโนมัติ ไม่มีโฆษณาบังคับ",
+    "id": "Zhao Yun melaju! RPG idle Tiga Kerajaan, bertarung sendiri. Tanpa iklan paksa.",
+    "ms": "Zhao Yun mara! RPG AFK Tiga Kerajaan yang bertempur sendiri. Tiada iklan paksa.",
+    "es": "¡Zhao Yun cabalga! RPG idle de los Tres Reinos que lucha por ti. Sin anuncios",
+    "pt_BR": "Zhao Yun avança! RPG idle dos Três Reinos que luta por você. Sem ads forçados.",
+    "fr": "RPG idle des Trois Royaumes : Zhao Yun combat pour toi. Sans pub forcée.",
+    "de": "Zhao Yun reitet! Drei-Reiche-Idle-RPG, das für dich kämpft. Keine Zwangswerbung.",
+    "ru": "Idle-RPG о Троецарствии: Чжао Юнь сражается сам. Без навязанной рекламы.",
+    "it": "Zhao Yun cavalca! RPG idle dei Tre Regni che lotta per te. No pubblicità forzata",
+    "pl": "Idle RPG z Trzech Królestw: Zhao Yun walczy za ciebie. Bez reklam na siłę.",
+    "tr": "Zhao Yun yolda! Senin için savaşan Üç Krallık idle RPG'si. Zorunlu reklam yok."
+   },
+   "feature": {
+    "ko": "jaryong2_2e9adff32c.jpg",
+    "en": "jaryong2_e1a2753969.jpg",
+    "ja": "jaryong2_ec0dd20be6.jpg",
+    "zh_TW": "jaryong2_e48bee7ba5.jpg",
+    "zh_CN": "jaryong2_a7962029eb.jpg",
+    "vi": "jaryong2_23cc78b638.jpg",
+    "th": "jaryong2_1730a8bea7.jpg",
+    "id": "jaryong2_f73e363e8c.jpg",
+    "ms": "jaryong2_d6b92ab581.jpg",
+    "es": "jaryong2_2fdc1301f0.jpg",
+    "pt_BR": "jaryong2_169b43b183.jpg",
+    "fr": "jaryong2_d3da0468b0.jpg",
+    "de": "jaryong2_8d84ee8cb2.jpg",
+    "ru": "jaryong2_baf7b7c0aa.jpg",
+    "it": "jaryong2_bf1a484039.jpg",
+    "pl": "jaryong2_1a5f547356.jpg",
+    "tr": "jaryong2_d2191b3b4f.jpg"
+   },
+   "shots": {
+    "ko": [
+     "jaryong2_1b0ccc0053.jpg",
+     "jaryong2_79bcb1afad.jpg",
+     "jaryong2_5e5e62943d.jpg"
+    ],
+    "en": [
+     "jaryong2_ed68c3fb30.jpg",
+     "jaryong2_6368a6fd90.jpg",
+     "jaryong2_29d5ba0ffc.jpg"
+    ],
+    "ja": [
+     "jaryong2_aa479a8c0f.jpg",
+     "jaryong2_def11db5b4.jpg",
+     "jaryong2_615309976c.jpg"
+    ],
+    "zh_TW": [
+     "jaryong2_26ee70b438.jpg",
+     "jaryong2_6b6179fba5.jpg",
+     "jaryong2_b26a74f8b9.jpg"
+    ],
+    "zh_CN": [
+     "jaryong2_47dd0ee599.jpg",
+     "jaryong2_80a53b2e6f.jpg",
+     "jaryong2_b2e993b9ee.jpg"
+    ],
+    "vi": [
+     "jaryong2_378dd32c8d.jpg",
+     "jaryong2_88d0cea7a4.jpg",
+     "jaryong2_fa43f158fa.jpg"
+    ],
+    "th": [
+     "jaryong2_c48ae19a00.jpg",
+     "jaryong2_04e6bf93e8.jpg",
+     "jaryong2_10c1b59483.jpg"
+    ],
+    "id": [
+     "jaryong2_2f33784f3a.jpg",
+     "jaryong2_f5f325f469.jpg",
+     "jaryong2_93859307cc.jpg"
+    ],
+    "ms": [
+     "jaryong2_c697f88a50.jpg",
+     "jaryong2_d652f85065.jpg",
+     "jaryong2_37d6ae1bca.jpg"
+    ],
+    "es": [
+     "jaryong2_b115925a4a.jpg",
+     "jaryong2_2ee71b2678.jpg",
+     "jaryong2_0900e08492.jpg"
+    ],
+    "pt_BR": [
+     "jaryong2_d388708aac.jpg",
+     "jaryong2_0cdcc773b2.jpg",
+     "jaryong2_5a6c56bad3.jpg"
+    ],
+    "fr": [
+     "jaryong2_da8373f466.jpg",
+     "jaryong2_1f2cbf6a4a.jpg",
+     "jaryong2_2e40d2d664.jpg"
+    ],
+    "de": [
+     "jaryong2_4110834114.jpg",
+     "jaryong2_eef9c37fec.jpg",
+     "jaryong2_e48d73a1bd.jpg"
+    ],
+    "ru": [
+     "jaryong2_df0e9ebc64.jpg",
+     "jaryong2_edfe03b4e5.jpg",
+     "jaryong2_ad2fb17523.jpg"
+    ],
+    "it": [
+     "jaryong2_e837a87fb4.jpg",
+     "jaryong2_110042e4c7.jpg",
+     "jaryong2_ebf958d474.jpg"
+    ],
+    "pl": [
+     "jaryong2_3998c46e51.jpg",
+     "jaryong2_84ee90ccb7.jpg",
+     "jaryong2_0a278cc00e.jpg"
+    ],
+    "tr": [
+     "jaryong2_200d20836b.jpg",
+     "jaryong2_6c3794c8a6.jpg",
+     "jaryong2_d432db789e.jpg"
+    ]
+   }
+  },
+  {
+   "id": "jaryong3",
+   "package": "com.teranore.chuljeongjaryong",
+   "name": {
+    "ko": "조자룡 출정기",
+    "en": "Zhao Yun: The March - Idle RPG",
+    "ja": "趙子龍出征記：放置RPG",
+    "zh_TW": "趙子龍出征記：放置RPG",
+    "zh_CN": "赵子龙出征记：挂机RPG",
+    "vi": "Triệu Vân Xuất Chinh: Idle RPG",
+    "th": "จูล่ง ออกศึก: RPG แนว Idle",
+    "id": "Zhao Yun: The March - RPG Idle",
+    "ms": "Zhao Yun: Ekspedisi - RPG AFK",
+    "es": "Zhao Yun: La Marcha - RPG idle",
+    "pt_BR": "Zhao Yun: A Marcha - RPG Idle",
+    "fr": "Zhao Yun: La Marche - RPG idle",
+    "de": "Zhao Yun: Der Feldzug - Idle",
+    "ru": "Чжао Юнь: Поход – Idle RPG",
+    "it": "Zhao Yun: La Marcia - Idle RPG",
+    "pl": "Zhao Yun: Wyprawa - Idle RPG",
+    "tr": "Zhao Yun: Sefer - Idle RPG"
+   },
+   "text": {
+    "ko": "창 한 자루로 천 리를 달리는 조운의 삼국지 방치형 RPG",
+    "en": "Zhao Yun rides on! A Three Kingdoms idle RPG that fights for you. No forced ads.",
+    "ja": "一槍で千里を駆ける趙雲！オートで戦い、休んでいる間も強くなる三国志放置RPG。強制広告なし",
+    "zh_TW": "一桿長槍馳騁千里的趙雲！自動戰鬥、休息時也會成長的三國志放置RPG。無強制廣告",
+    "zh_CN": "一杆长枪驰骋千里的赵云！自动战斗、休息时也会成长的三国志挂机RPG。无强制广告",
+    "vi": "Triệu Vân tung hoành! RPG treo máy Tam Quốc tự đánh thay bạn. Không ép xem QC.",
+    "th": "จูล่งบุกตะลุยพันลี้! RPG สามก๊กแนว Idle สู้เองอัตโนมัติ ไม่มีโฆษณาบังคับ",
+    "id": "Zhao Yun melaju! RPG idle Tiga Kerajaan, bertarung sendiri. Tanpa iklan paksa.",
+    "ms": "Zhao Yun mara! RPG AFK Tiga Kerajaan yang bertempur sendiri. Tiada iklan paksa.",
+    "es": "¡Zhao Yun cabalga! RPG idle de los Tres Reinos que lucha por ti. Sin anuncios",
+    "pt_BR": "Zhao Yun avança! RPG idle dos Três Reinos que luta por você. Sem ads forçados.",
+    "fr": "RPG idle des Trois Royaumes : Zhao Yun combat pour toi. Sans pub forcée.",
+    "de": "Zhao Yun reitet! Drei-Reiche-Idle-RPG, das für dich kämpft. Keine Zwangswerbung.",
+    "ru": "Idle-RPG о Троецарствии: Чжао Юнь сражается сам. Без навязанной рекламы.",
+    "it": "Zhao Yun cavalca! RPG idle dei Tre Regni che lotta per te. No pubblicità forzata",
+    "pl": "Idle RPG z Trzech Królestw: Zhao Yun walczy za ciebie. Bez reklam na siłę.",
+    "tr": "Zhao Yun yolda! Senin için savaşan Üç Krallık idle RPG'si. Zorunlu reklam yok."
+   },
+   "feature": {
+    "ko": "jaryong3_2e9adff32c.jpg",
+    "en": "jaryong3_e1a2753969.jpg",
+    "ja": "jaryong3_ec0dd20be6.jpg",
+    "zh_TW": "jaryong3_e48bee7ba5.jpg",
+    "zh_CN": "jaryong3_a7962029eb.jpg",
+    "vi": "jaryong3_23cc78b638.jpg",
+    "th": "jaryong3_1730a8bea7.jpg",
+    "id": "jaryong3_f73e363e8c.jpg",
+    "ms": "jaryong3_d6b92ab581.jpg",
+    "es": "jaryong3_2fdc1301f0.jpg",
+    "pt_BR": "jaryong3_169b43b183.jpg",
+    "fr": "jaryong3_d3da0468b0.jpg",
+    "de": "jaryong3_8d84ee8cb2.jpg",
+    "ru": "jaryong3_baf7b7c0aa.jpg",
+    "it": "jaryong3_bf1a484039.jpg",
+    "pl": "jaryong3_1a5f547356.jpg",
+    "tr": "jaryong3_d2191b3b4f.jpg"
+   },
+   "shots": {
+    "ko": [
+     "jaryong3_05e3fe6dce.jpg",
+     "jaryong3_626dcb66c7.jpg",
+     "jaryong3_3b64286bf9.jpg"
+    ],
+    "en": [
+     "jaryong3_17bf42281d.jpg",
+     "jaryong3_ff63d824ef.jpg",
+     "jaryong3_90960f29a4.jpg"
+    ],
+    "ja": [
+     "jaryong3_7e65eb5ecc.jpg",
+     "jaryong3_666dfafb52.jpg",
+     "jaryong3_99becdf1a8.jpg"
+    ],
+    "zh_TW": [
+     "jaryong3_b5ad796c79.jpg",
+     "jaryong3_fb97c388da.jpg",
+     "jaryong3_318fa8ed24.jpg"
+    ],
+    "zh_CN": [
+     "jaryong3_6cfe89f533.jpg",
+     "jaryong3_516536c46b.jpg",
+     "jaryong3_4a90876071.jpg"
+    ],
+    "vi": [
+     "jaryong3_5c9554772b.jpg",
+     "jaryong3_8f6e214784.jpg",
+     "jaryong3_23ac019610.jpg"
+    ],
+    "th": [
+     "jaryong3_d64628038d.jpg",
+     "jaryong3_3562489991.jpg",
+     "jaryong3_324c70fad7.jpg"
+    ],
+    "id": [
+     "jaryong3_70a4a46283.jpg",
+     "jaryong3_f676c9fa9c.jpg",
+     "jaryong3_11cd9d2bad.jpg"
+    ],
+    "ms": [
+     "jaryong3_6bd5cdb210.jpg",
+     "jaryong3_afc3ddc1f8.jpg",
+     "jaryong3_b5ecbffcb6.jpg"
+    ],
+    "es": [
+     "jaryong3_493845ca63.jpg",
+     "jaryong3_cc1fc42fcc.jpg",
+     "jaryong3_8898882990.jpg"
+    ],
+    "pt_BR": [
+     "jaryong3_4dbc004a45.jpg",
+     "jaryong3_8e26382893.jpg",
+     "jaryong3_8928089fda.jpg"
+    ],
+    "fr": [
+     "jaryong3_a24e5992b3.jpg",
+     "jaryong3_21642069e0.jpg",
+     "jaryong3_5b56aabcaf.jpg"
+    ],
+    "de": [
+     "jaryong3_6ad3144a06.jpg",
+     "jaryong3_ee89b1c3c0.jpg",
+     "jaryong3_5541d25534.jpg"
+    ],
+    "ru": [
+     "jaryong3_5678fb2fd0.jpg",
+     "jaryong3_3368dd42ad.jpg",
+     "jaryong3_30f796a881.jpg"
+    ],
+    "it": [
+     "jaryong3_dec47e3a95.jpg",
+     "jaryong3_9616bbcd86.jpg",
+     "jaryong3_237f4f37ea.jpg"
+    ],
+    "pl": [
+     "jaryong3_b9ac5aaf8b.jpg",
+     "jaryong3_5a4642f6d2.jpg",
+     "jaryong3_4d7b5e7a3b.jpg"
+    ],
+    "tr": [
+     "jaryong3_4cdef2564a.jpg",
+     "jaryong3_dc76507692.jpg",
+     "jaryong3_74e95b0108.jpg"
+    ]
+   }
+  },
+  {
    "id": "jojo",
    "package": "com.teranore.chuljeongjojo",
    "name": {
