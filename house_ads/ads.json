@@ -251,7 +251,8 @@
      "jaryong_4cdef2564a.jpg",
      "jaryong_200d20836b.jpg"
     ]
-   }
+   },
+   "on": false
   },
   {
    "id": "jaryong2",
@@ -399,7 +400,8 @@
      "jaryong2_6c3794c8a6.jpg",
      "jaryong2_d432db789e.jpg"
     ]
-   }
+   },
+   "on": false
   },
   {
    "id": "jaryong3",
@@ -547,7 +549,8 @@
      "jaryong3_dc76507692.jpg",
      "jaryong3_74e95b0108.jpg"
     ]
-   }
+   },
+   "on": false
   },
   {
    "id": "jojo",
@@ -695,7 +698,8 @@
      "jojo_24458bb4da.jpg",
      "jojo_2054d86991.jpg"
     ]
-   }
+   },
+   "on": false
   },
   {
    "id": "chuljeong",
@@ -843,7 +847,8 @@
      "chuljeong_ea59cd9b5c.jpg",
      "chuljeong_b129d19587.jpg"
     ]
-   }
+   },
+   "on": false
   },
   {
    "id": "steelbanner",
@@ -871,7 +876,8 @@
      "steelbanner_239972a7fa.jpg",
      "steelbanner_e200fb763d.jpg"
     ]
-   }
+   },
+   "on": false
   },
   {
    "id": "hexwarren",
@@ -898,7 +904,8 @@
      "hexwarren_4d361f2b6a.jpg",
      "hexwarren_91a74f7484.jpg"
     ]
-   }
+   },
+   "on": false
   },
   {
    "id": "blockflare",
@@ -921,7 +928,8 @@
     "en": [
      "blockflare_72f4ff32b0.jpg"
     ]
-   }
+   },
+   "on": false
   },
   {
    "id": "sudoku",
@@ -944,7 +952,8 @@
     "en": [
      "sudoku_eedf49ea71.jpg"
     ]
-   }
+   },
+   "on": false
   },
   {
    "id": "reaper",
@@ -967,7 +976,8 @@
      "reaper_fcb8bd64a2.jpg",
      "reaper_a8e524b57d.jpg"
     ]
-   }
+   },
+   "on": false
   }
  ]
 }
