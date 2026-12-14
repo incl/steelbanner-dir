@@ -1,6 +1,13 @@
 {
- "ver": "30b6336b4cf51e9c3575282a60686d17",
+ "ver": "623fb8954549f6c72dc034ab52dafb58",
  "notices": [
+  {
+   "id": 41,
+   "title": "Hard Stages Now Open Up to Chapter 50",
+   "body": "Hard stages are now open from Chapter 20 up to Chapter 50.\nClear every stage of a chapter on Normal to unlock the same chapter on Hard.\nFrom Chapter 21, each stage drops shards of a set card, and the last stage of each chapter drops Legendary shards.\nEvery first clear gives 10 gems. Good luck!",
+   "at": 1797212263,
+   "ends": 1797865199
+  },
   {
    "id": 40,
    "title": "New Mode — Banner Festival",
@@ -14,27 +21,6 @@
    "body": "@tag content\nMy Lord, the Boss Raid is open. Enter from “Modes” next to Sortie in the lobby, until Dec 14 (Mon) 05:00.\n\n## This Boss\n[card n_moonelf] A Nature legend not yet available from summons. Joins summons on Dec 14.\n- Escorts: Nature · Weakness: Machine (double damage)\n\n## Boss Raid\n- The boss's remaining HP carries over between fights. Bring it down over several fights.\n- Defeat it for kill gold and escort card shards, then a stronger boss appears in the next round. Every 3rd round also grants Gems.\n- Five fights a day, auto or by hand.\n- When the period ends, Endless Tower Season 2 opens.\n\n## New Nature Cards\n[cards el_queen f_toadstool n_harbinger]\n- Available from summons starting today. They also appear as boss escorts.",
    "at": 1795937992,
    "ends": 1797260399
-  },
-  {
-   "id": 38,
-   "title": "New Cards — Howling Wolf & Wolf Alpha",
-   "body": "@tag new\nMy liege, two new wolf cards have joined the Neutral faction.\n\n[card n_wolf_howler] With three wolves on the field, all three gain +3 attack — the bigger the pack, the stronger it gets.\n\n[card n_wolf_alpha] Every attack calls a Wolf Pack into an empty slot — the longer it fights, the bigger the pack grows.\n\nWolf Girl, Ashen Wolf, Werewolf, and the Wolf Pack summoned by the Alpha all count as wolves. Try building a wolf deck!\n\n## How to Get Them\n- Now appearing in summons starting today.",
-   "at": 1795480760,
-   "ends": 1796741999
-  },
-  {
-   "id": 37,
-   "title": "Nature Faction Card Rework",
-   "body": "@tag patch\nMy Lord, here is news of the Nature faction rework.\nInstead of counterattacking, Nature now shields its allies, passes on its strength when it falls, and grows stronger as its allies take hits.\n\n## Nature Card Rework\n[change n_treant] Instead of counterattacking, it takes damage in place of the allies on both sides. (1/2/3/4/5/6) On level-up it gains 2 HP instead of attack.\n[change n_druid] Instead of counterattacking, it gains Frontline, and when it falls it gives HP to one adjacent ally. (2/3/3/4/4/5)\n[change f_dryad] Instead of a death effect, whenever another Nature ally takes damage, that ally gains attack. (1/2/2/3/3/4)\n[change n_fairy] Instead of striking an enemy when it falls, it gives attack to one adjacent ally. (2/3/3/4/4/5)\n---\n- Numbers in parentheses are the values for skill levels 1 to 6.\n- If allies stand on both sides, one of them is chosen at random.\n- Skill upgrade steps and costs are unchanged, and already-upgraded cards use the new values immediately.\n- Vine leaves and petals bloom when the Flower Fairy or Forest Druid falls.\n- Puzzle stages keep the skills they were built with.\n\nWe will keep refining the battlefield. Thank you, my Lord.",
-   "at": 1795414186,
-   "ends": 1796655599
-  },
-  {
-   "id": 36,
-   "title": "New Version Update",
-   "body": "@tag patch\nMy liege, here is what's new in the latest version.\nUpdate the app from the store to receive the changes below.\n\n## Demon Card Adjustments\n[nerf d_darkknight] Now gains +1/+1 only when another Demon ally takes damage, instead of any ally.\n[buff d_vampire] Instead of +1/+1 if any ally is damaged, now gains +1/+1 for each damaged ally.\n[change u_vampirelord] Stolen health now counts as damage. Max health stays the same, and effects that trigger when an ally takes damage, such as Blood Countess and Demon Empress, now activate.\n\n## Machine Card Adjustments\n[buff w_cannoneer] Slay effect now gives a card of the same faction in your deck +2/+2 instead of +1/+1.\n- This follows the attack and health changes announced in the previous notice.\n\n## Card Descriptions\n- Skill descriptions that said \"same faction\" now show the actual faction name. (e.g. \"a Machine card in your deck\")\n\n## Visual Improvements\n- When Blood Countess triggers, a crimson glow and blood drops rise above the card.\n- When Vampire Lord steals health, blood drops stream into it.\n- Apprentice Witch's Opening throws a potion flask that shatters, and Battle Mage's Opening sends a magic ring to each target.\n- When granting Frontline, a shield flies from the giving card to the receiving card.\n- Cards with the Defense skill now show \"Defense!\" as the attack approaches, so you can see which effect triggers.\n- When both cards strike back at each other, their damage is shown at the same time.\n- In auto battle, it's easier to see which of the three cards was picked.\n- Tapping the screen now gives a small sparkle.\n\n## Convenience\n- A sort button has been added to owned cards in the Deck tab. Each tap cycles through rarity high/low and level high/low.\n- Japanese is now supported, and card voices follow your screen language.\n- Large amounts are now shortened (e.g. 123.4M).\n- Your gold is now shown at the top right of the Training screen.\n\n## League\n- Rankings now show Power instead of score and wins.\n- Other lords' info windows no longer show last login, battle record, or join date.\n\nWe'll keep refining the battlefield for you. Thank you!",
-   "at": 1795406752,
-   "ends": 1796655599
   },
   {
    "id": 32,
